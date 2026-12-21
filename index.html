@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrihari | Lead Cinematographer & Senior DOP Portfolio</title>
+  <meta name="description" content="Portfolio of Shrihari — Lead Cinematography at AIM Media House (promoted within 7 months from Senior DOP). Feature Films, Documentaries, Corporate Ads, TVCs & Ad Films." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07080a;
+      --surface: #0f1116;
+      --surface-2: #161922;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(212, 168, 83, 0.45);
+      --text: #f3f1ec;
+      --muted: #9ca3af;
+      --gold: #d4a853;
+      --gold-soft: rgba(212, 168, 83, 0.14);
+      --red: #e5484d;
+      --radius: 14px;
+      --max-w: 1280px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle film grain & ambient glow */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 18% 12%, rgba(212, 168, 83, 0.08), transparent 42%),
+                  radial-gradient(circle at 84% 78%, rgba(80, 120, 200, 0.05), transparent 40%);
+      z-index: 0;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .display { font-family: 'Syne', sans-serif; }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 8, 10, 0.82);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    .rec-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--red);
+      box-shadow: 0 0 12px var(--red);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: all 0.22s ease;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #090a0d;
+      font-weight: 600;
+    }
+    .btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-outline {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+    }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* Hero */
+    .hero {
+      padding: 78px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--border-strong);
+      background: var(--gold-soft);
+      color: var(--gold);
+    }
+    .pill-muted {
+      border-color: var(--border);
+      background: var(--surface);
+      color: var(--muted);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 44px;
+      align-items: end;
+    }
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.4rem, 5.2vw, 4.35rem);
+      line-height: 1.03;
+      letter-spacing: -0.025em;
+      margin-bottom: 20px;
+    }
+    h1 span { color: var(--gold); }
+    .hero-desc {
+      font-size: 1.06rem;
+      color: #c8cdd6;
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Viewfinder Stats Card */
+    .vf-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+    .vf-corner {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-color: var(--gold);
+      border-style: solid;
+      opacity: 0.7;
+    }
+    .tl { top: 10px; left: 10px; border-width: 2px 0 0 2px; }
+    .tr { top: 10px; right: 10px; border-width: 2px 2px 0 0; }
+    .bl { bottom: 10px; left: 10px; border-width: 0 0 2px 2px; }
+    .br { bottom: 10px; right: 10px; border-width: 0 2px 2px 0; }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 14px;
+    }
+    .stat {
+      padding: 14px;
+      background: var(--surface-2);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .stat-val {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .stat-lbl {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Section Headings */
+    section { padding: 68px 0; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .sec-label {
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      line-height: 1.15;
+    }
+
+    /* Filter & Controls Bar */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab {
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--muted);
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .tab:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .tab.active {
+      background: var(--gold);
+      color: #090a0d;
+      font-weight: 600;
+    }
+    .tab-count {
+      opacity: 0.7;
+      font-size: 0.75rem;
+      margin-left: 4px;
+    }
+
+    .filters-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .input, select {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      outline: none;
+    }
+    .input:focus, select:focus { border-color: var(--gold); }
+
+    /* Video Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+    .thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #101218;
+      overflow: hidden;
+    }
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .card:hover .thumb-wrap img { transform: scale(1.04); }
+    .thumb-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(7,8,10,0.86) 0%, rgba(7,8,10,0.15) 55%, rgba(7,8,10,0.45) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .play-btn {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(212, 168, 83, 0.92);
+      color: #090a0d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+      transition: transform 0.2s ease;
+    }
+    .card:hover .play-btn { transform: scale(1.1); }
+    .badge-top-left {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(7, 8, 10, 0.8);
+      border: 1px solid rgba(212, 168, 83, 0.45);
+      color: var(--gold);
+      backdrop-filter: blur(6px);
+    }
+    .badge-top-right {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 0.7rem;
+      background: rgba(7, 8, 10, 0.82);
+      color: #e5e7eb;
+      border: 1px solid var(--border);
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+    .card-title {
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.38;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-foot {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Behance Sync Placeholder Card */
+    .behance-banner {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(212,168,83,0.1), rgba(22,25,34,0.95));
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* About & Craft Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 32px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+    .timeline {
+      margin-top: 22px;
+      display: grid;
+      gap: 16px;
+    }
+    .tl-item {
+      padding-left: 18px;
+      border-left: 2px solid var(--gold);
+    }
+    .tl-role { font-weight: 600; font-size: 1rem; }
+    .tl-time { font-size: 0.78rem; color: var(--gold); margin-bottom: 4px; }
+    .tl-desc { font-size: 0.88rem; color: var(--muted); }
+
+    .gear-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .gear-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .gear-box h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .gear-box p { font-size: 0.85rem; color: #cbd5e1; }
+
+    /* Cinema Lightbox Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 4, 6, 0.92);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 1040px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75);
+      max-height: 94vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .modal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+    .player-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .player-wrap iframe, .player-wrap video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .modal-info {
+      padding: 18px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Studio Manager Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 20px;
+    }
+    .form-full { grid-column: 1 / -1; }
+    .field label {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      font-family: inherit;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .foot-flex {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 640px) {
+      .grid, .gear-grid, .form-grid { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="rec-dot"></span>
+        <span class="display">SHRIHARI</span>
+        <span class="mono" style="font-size:0.72rem;color:var(--gold);font-weight:400;">// LEAD DOP</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#works">Works</a>
+        <a href="#about">Journey & Craft</a>
+        <a href="#arsenal">Camera & Lighting</a>
+        <a href="#channels">Channels</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline" onclick="openManager()">+ Add Behance / Video</button>
+        <a href="https://www.behance.net/shrihari248" target="_blank" rel="noopener" class="btn btn-primary">Behance Reel ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta">
+          <span class="pill mono">● Senior DOP → Lead Cinematography in 7 Months</span>
+          <span class="pill pill-muted mono">24 FPS • Anamorphic &amp; Large Format</span>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <h1 class="display">Visual Storytelling Across <span>Every Lens, Light &amp; Industry.</span></h1>
+            <p class="hero-desc">
+              I am <strong>Shrihari</strong>, Lead Cinematography at <strong>AIM Media House</strong>. Having worked across every vertical—from narrative <strong>Feature Films</strong> and investigative <strong>Documentaries</strong> to high-impact <strong>Corporate Ads, TVCs, and Ad Films</strong>—I bring hands-on command over every camera system and lighting rig the industry has to offer.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-primary" onclick="playFeatured()">▶ Play Trending Featured Work</button>
+              <a href="#works" class="btn btn-outline">Browse Categories</a>
+              <a href="https://www.behance.net/shrihari248" target="_blank" rel="noopener" class="btn btn-outline">Behance Profile ↗</a>
+            </div>
+          </div>
+
+          <div class="vf-card">
+            <span class="vf-corner tl"></span><span class="vf-corner tr"></span>
+            <span class="vf-corner bl"></span><span class="vf-corner br"></span>
+            <div class="mono" style="font-size:0.74rem;color:var(--gold);letter-spacing:0.1em;">CAREER MILESTONE // AIM MEDIA HOUSE</div>
+            <p style="margin-top:8px;font-size:0.94rem;color:#d1d5db;">
+              Joined as <strong>Senior Director of Photography</strong> and promoted to <strong>Lead Cinematography within 7 months</strong>—spearheading visual craft for AIM Originals &amp; AIM Network.
+            </p>
+            <div class="stat-row">
+              <div class="stat">
+                <div class="stat-val">7 Mos</div>
+                <div class="stat-lbl">Senior DOP → Lead Cinematography</div>
+              </div>
+              <div class="stat">
+                <div class="stat-val">5 Formats</div>
+                <div class="stat-lbl">Features, Docs, Corporate, TVC, Ad Films</div>
+              </div>
+              <div class="stat">
+                <div class="stat-val">109K+</div>
+                <div class="stat-lbl">Top 2026 Featured Episode Views</div>
+              </div>
+              <div class="stat">
+                <div class="stat-val">All Rigs</div>
+                <div class="stat-lbl">Cinema Cameras &amp; Full Lighting Ecosystems</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorized Video Portfolio -->
+    <section id="works">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-label mono">01 // Curated Screening Room (Past 12 Months + Behance)</div>
+            <h2 class="display">Categorized Cinematography Works</h2>
+          </div>
+          <div style="font-size:0.86rem;color:var(--muted);">
+            Click any film to watch directly inside the site.
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="tabs" id="categoryTabs"></div>
+          <div class="filters-right">
+            <input type="search" id="searchInput" class="input" placeholder="Search films, clients, tech..." />
+            <select id="sourceFilter" aria-label="Filter by source">
+              <option value="ALL">All Sources</option>
+              <option value="AIM Network">AIM Network (@aimmediahouse)</option>
+              <option value="AIM Originals">AIM Originals (@AIMOriginals)</option>
+              <option value="AIM Events">AIM Branded / Events</option>
+              <option value="Behance">Behance (shrihari248)</option>
+            </select>
+            <select id="sortSelect" aria-label="Sort videos">
+              <option value="trending">Sort: Trending (Most Viewed)</option>
+              <option value="latest">Sort: Latest (2026)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid" id="videoGrid"></div>
+      </div>
+    </section>
+
+    <!-- About & Career Trajectory -->
+    <section id="about" style="border-top: 1px solid var(--border);">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-label mono">02 // Director of Photography Profile</div>
+            <h2 class="display">Experience Across Every Industry</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="panel">
+            <h3 class="display" style="font-size:1.3rem;margin-bottom:12px;">About Shrihari</h3>
+            <p style="color:#cbd5e1;font-size:0.95rem;margin-bottom:14px;">
+              With extensive on-set experience spanning <strong>every major industry</strong>—narrative cinema, deep-tech semiconductor &amp; quantum cleanrooms, global enterprise summits, commercial product stages, and unscripted documentary environments—I adapt visual grammar to serve the story, never the other way around.
+            </p>
+            <p style="color:#cbd5e1;font-size:0.95rem;">
+              My technical foundation is built on <strong>hands-on mastery of every camera system and lighting instrument</strong> the industry offers, allowing seamless execution whether rigging a controlled studio TVC or capturing fast-moving, high-stakes documentary footage on location.
+            </p>
+
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-time mono">CURRENT ROLE // PROMOTED IN 7 MONTHS</div>
+                <div class="tl-role">Lead Cinematography — AIM Media House (AIM Originals &amp; AIM Network)</div>
+                <div class="tl-desc">Leading cinematography direction, visual look-development, lighting design, and multi-cam production standards across flagship documentaries, tech podcasts, enterprise brand films, and live summit aftermovies.</div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-time mono">JOINED AS</div>
+                <div class="tl-role">Senior Director of Photography (Senior DOP) — AIM Media House</div>
+                <div class="tl-desc">Elevated production value and visual storytelling across AIM's digital video ecosystem, earning promotion to Lead Cinematography within 7 months.</div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-time mono">INDEPENDENT &amp; COMMERCIAL PORTFOLIO</div>
+                <div class="tl-role">Director of Photography — Feature Films, TVCs, Ad Films &amp; Documentaries</div>
+                <div class="tl-desc">Cross-industry commercial and narrative work archived on <a href="https://www.behance.net/shrihari248" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline;">behance.net/shrihari248</a>.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" id="arsenal">
+            <h3 class="display" style="font-size:1.3rem;margin-bottom:8px;">Camera &amp; Lighting Command</h3>
+            <p style="color:var(--muted);font-size:0.88rem;">Hands-on field proficiency across every tier of cinema production hardware.</p>
+
+            <div class="gear-grid">
+              <div class="gear-box">
+                <h4>Cinema Cameras</h4>
+                <p>ARRI Alexa Systems, RED DSMC2 / V-Raptor, Sony VENICE &amp; FX9/FX6/FX3, Blackmagic URSA &amp; Cinema Line</p>
+              </div>
+              <div class="gear-box">
+                <h4>Optics &amp; Formats</h4>
+                <p>Anamorphic Primes, Large-Format Spherical Cinema Glass, Macro/Probe Lenses, High-Speed Telephoto</p>
+              </div>
+              <div class="gear-box">
+                <h4>Lighting Systems</h4>
+                <p>HMIs, High-Output COB LEDs (Aputure / Nanlite / ARRI SkyPanel), Tungsten, RGBWW Tube Arrays &amp; Softboxes</p>
+              </div>
+              <div class="gear-box">
+                <h4>Movement &amp; Grip</h4>
+                <p>3-Axis Gimbals, Steadicam/Easyrig, Motorized Sliders, Dana Dolly, Jibs, Multi-Cam Live &amp; Run-and-Gun Rigs</p>
+              </div>
+            </div>
+
+            <div style="margin-top:20px;padding:16px;border-radius:10px;background:var(--gold-soft);border:1px solid var(--border-strong);">
+              <div class="mono" style="font-size:0.74rem;color:var(--gold);margin-bottom:4px;">INDUSTRY VERSATILITY</div>
+              <div style="font-size:0.86rem;color:#e5e7eb;">
+                Narrative Cinema • Quantum &amp; Semiconductor Cleanrooms • Enterprise Banking &amp; GCCs • Aerospace • Broadcast TVCs • D2C &amp; Commercial Ad Films
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Channels -->
+    <section id="channels" style="border-top: 1px solid var(--border);">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-label mono">03 // Connected Profiles</div>
+            <h2 class="display">Explore Full Channels</h2>
+          </div>
+        </div>
+        <div class="grid">
+          <a href="https://www.behance.net/shrihari248" target="_blank" rel="noopener" class="panel" style="display:block;">
+            <div class="mono" style="font-size:0.75rem;color:var(--gold);">BEHANCE PORTFOLIO</div>
+            <h3 class="display" style="margin:8px 0;">behance.net/shrihari248</h3>
+            <p style="font-size:0.88rem;color:var(--muted);">Feature films, commercial TVCs, ad films, and visual reels curated on Behance.</p>
+          </a>
+          <a href="https://www.youtube.com/@AIMOriginals/videos" target="_blank" rel="noopener" class="panel" style="display:block;">
+            <div class="mono" style="font-size:0.75rem;color:var(--gold);">YOUTUBE // @AIMOriginals</div>
+            <h3 class="display" style="margin:8px 0;">AIM Originals</h3>
+            <p style="font-size:0.88rem;color:var(--muted);">Original deep-tech documentaries, Insider.AI tours, After Hours series &amp; investigative explainers.</p>
+          </a>
+          <a href="https://www.youtube.com/@aimmediahouse" target="_blank" rel="noopener" class="panel" style="display:block;">
+            <div class="mono" style="font-size:0.75rem;color:var(--gold);">YOUTUBE // @aimmediahouse</div>
+            <h3 class="display" style="margin:8px 0;">AIM Network (AIM Media House)</h3>
+            <p style="font-size:0.88rem;color:var(--muted);">387K+ subscriber newsroom featuring Simulated Reality, Tech Talk, GCC Insider &amp; summit films.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-flex">
+      <div>
+        <strong class="display" style="color:var(--text);">SHRIHARI</strong> — Lead Cinematography &amp; Senior DOP
+      </div>
+      <div class="mono" style="font-size:0.78rem;">
+        Static Single-File Portfolio • Lifetime Free Hosting Ready
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Site Cinema Video Modal -->
+  <div class="modal-backdrop" id="videoModal" onclick="if(event.target===this) closeVideoModal()">
+    <div class="modal-box">
+      <div class="modal-top">
+        <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+          <span class="pill mono" id="modalCat" style="padding:4px 10px;">CATEGORY</span>
+          <span class="mono" id="modalSource" style="font-size:0.76rem;color:var(--muted);">SOURCE</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button class="btn btn-outline" style="padding:6px 12px;font-size:0.78rem;" onclick="stepVideo(-1)">← Prev</button>
+          <button class="btn btn-outline" style="padding:6px 12px;font-size:0.78rem;" onclick="stepVideo(1)">Next →</button>
+          <button class="btn btn-primary" style="padding:6px 14px;font-size:0.78rem;" onclick="closeVideoModal()">✕ Close</button>
+        </div>
+      </div>
+      <div class="player-wrap" id="playerWrap"></div>
+      <div class="modal-info">
+        <div style="max-width:700px;">
+          <h3 id="modalTitle" class="display" style="font-size:1.25rem;margin-bottom:6px;"></h3>
+          <p id="modalDesc" style="font-size:0.88rem;color:var(--muted);"></p>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;">
+          <span id="modalStats" class="mono" style="font-size:0.78rem;color:var(--gold);"></span>
+          <a id="modalExternal" href="#" target="_blank" rel="noopener" class="btn btn-outline" style="padding:7px 14px;font-size:0.78rem;">Open Original Link ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Studio Manager Modal (Add Behance / Vimeo / YouTube Videos) -->
+  <div class="modal-backdrop" id="managerModal" onclick="if(event.target===this) closeManager()">
+    <div class="modal-box" style="max-width:680px;">
+      <div class="modal-top">
+        <strong class="display">Add Behance / Custom Video to Site</strong>
+        <button class="btn btn-outline" style="padding:6px 12px;" onclick="closeManager()">✕</button>
+      </div>
+      <form id="addForm" class="form-grid" onsubmit="handleAddProject(event)">
+        <div class="field form-full">
+          <label>Video / Project Title</label>
+          <input required id="fTitle" placeholder="e.g., Echoes of Light — Feature Film / Brand TVC" />
+        </div>
+        <div class="field">
+          <label>Category</label>
+          <select id="fCategory">
+            <option value="Feature Films">Feature Films</option>
+            <option value="Documentary">Documentary</option>
+            <option value="Corporate Ads">Corporate Ads</option>
+            <option value="TVCs">TVCs</option>
+            <option value="AD Films">AD Films</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Platform / Source</label>
+          <select id="fPlatform">
+            <option value="behance">Behance Project URL / ID</option>
+            <option value="youtube">YouTube URL / ID</option>
+            <option value="vimeo">Vimeo URL / ID</option>
+            <option value="mp4">Direct MP4 Video URL</option>
+          </select>
+        </div>
+        <div class="field form-full">
+          <label>URL or Video/Project ID</label>
+          <input required id="fUrl" placeholder="Paste https://www.behance.net/gallery/12345678/... or YouTube/Vimeo link" />
+        </div>
+        <div class="field form-full">
+          <label>Short Description &amp; Camera / Lighting Notes</label>
+          <textarea id="fDesc" rows="2" placeholder="Shot on ARRI Alexa Mini LF • Anamorphic • Role: DOP"></textarea>
+        </div>
+        <div class="form-full" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;">
+          <button type="button" class="btn btn-outline" onclick="exportProjectsJson()">Copy Full Projects JSON</button>
+          <button type="submit" class="btn btn-primary">+ Save &amp; Play on Site</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // VERIFIED 2026 PORTFOLIO DATA (Past 12 Months from AIM Originals & AIM Network)
+    // Add your Behance Project IDs / Feature Films / TVCs directly in this array
+    // or via the "+ Add Behance / Video" button in the top bar!
+    // =========================================================================
+    const DEFAULT_PROJECTS = [
+      {
+        id: "nYYfWsCwKqc",
+        platform: "youtube",
+        title: "Why Most Enterprise AI Projects Never Scale | Ft. Vikas Bhalla, EXL",
+        category: "Corporate Ads",
+        source: "AIM Network",
+        year: "Jul 2026",
+        views: 109000,
+        viewsLabel: "109K views",
+        desc: "Simulated Reality flagship executive film featuring EXL's President of AI Operations on scaling enterprise AI across banking, insurance, and healthcare."
+      },
+      {
+        id: "Gc0_VT_i6yU",
+        platform: "youtube",
+        title: "Inside India's Largest Quantum Chip Foundry: QpiAI's 70,000 Sq Ft Bet",
+        category: "Documentary",
+        source: "AIM Originals",
+        year: "Aug 2026",
+        views: 64000,
+        viewsLabel: "64K views",
+        desc: "20-minute cleanroom & cryogenic lab documentary filmed inside Asia's largest 8-inch quantum chip foundry in Bengaluru."
+      },
+      {
+        id: "PhjTc4X9WC8",
+        platform: "youtube",
+        title: "VAR EXPOSED: The Hidden CHIP Inside FIFA's World Cup Ball",
+        category: "Documentary",
+        source: "AIM Originals",
+        year: "Jul 2026",
+        views: 27000,
+        viewsLabel: "27K views",
+        desc: "Investigative tech documentary breaking down the 500Hz IMU sensor and 29-point optical tracking architecture at the 2026 FIFA World Cup."
+      },
+      {
+        id: "wI6BgYMl-Vk",
+        platform: "youtube",
+        title: "Inside India's GCC Revolution: Driving Global Innovation at Scale | LinkedIn",
+        category: "Corporate Ads",
+        source: "AIM Network",
+        year: "May 2026",
+        views: 12000,
+        viewsLabel: "12K views",
+        desc: "Branded corporate leadership production in collaboration with LinkedIn and Carelon Global Solutions India."
+      },
+      {
+        id: "3R2yvYxFPs8",
+        platform: "youtube",
+        title: "EY Just Built India's Most Advanced AI Center | Ft. EY Global Vice Chairman",
+        category: "Corporate Ads",
+        source: "AIM Originals",
+        year: "Jul 2026",
+        views: 11000,
+        viewsLabel: "11K views",
+        desc: "Inside EY's 40,000 sq ft AI Re-imagination Center in Bengaluru showcasing robotics, digital twins, and smart factory simulations."
+      },
+      {
+        id: "JPEhK4tSf78",
+        platform: "youtube",
+        title: "Inside Spharaka: India's Only Cybersecurity AI Platform Stops Hackers in Seconds",
+        category: "Documentary",
+        source: "AIM Originals",
+        year: "Jul 2026",
+        views: 9500,
+        viewsLabel: "Featured Original",
+        desc: "Founder-led deep-tech documentary film profiling India's autonomous cybersecurity AI architects."
+      },
+      {
+        id: "AeuDiIT9VB0",
+        platform: "youtube",
+        title: "BREAKING: Bengaluru's QpiAI Launches India's First 64-Qubit Quantum Processor",
+        category: "Documentary",
+        source: "AIM Network",
+        year: "Jun 2026",
+        views: 8500,
+        viewsLabel: "2026 Release",
+        desc: "Field coverage and hardware showcase of India's Kaveri 64-qubit superconducting quantum processor launch."
+      },
+      {
+        id: "2XJlrVyFBK0",
+        platform: "youtube",
+        title: "Bengaluru's New District Just for Foreign Tech Centres. Why?",
+        category: "Documentary",
+        source: "AIM Network",
+        year: "Dec 2026",
+        views: 7200,
+        viewsLabel: "Dec 2026",
+        desc: "Visual explainer & urban tech report examining the 28-million sq ft GCC District near Kempegowda International Airport."
+      },
+      {
+        id: "8WlmcnQ6UzY",
+        platform: "youtube",
+        title: "Convergence Room Hyderabad | AI Works for Me | Aftermovie (Straive x AIM)",
+        category: "AD Films",
+        source: "AIM Events",
+        year: "Jul 2026",
+        views: 4500,
+        viewsLabel: "2026 Aftermovie",
+        desc: "Cinematic branded event film shot at ITC Kohenur, Hyderabad for Straive & AIM's CXO Convergence Room."
+      },
+      {
+        id: "ITEIJ1k5ALk",
+        platform: "youtube",
+        title: "CXO Roundtable — Mumbai Edition | Sofitel BKC | Aftermovie",
+        category: "AD Films",
+        source: "AIM Events",
+        year: "May 2026",
+        views: 4100,
+        viewsLabel: "2026 Aftermovie",
+        desc: "High-craft branded aftermovie capturing executive dialogues at Sofitel Mumbai BKC."
+      },
+      {
+        id: "FDP1_E7HY0E",
+        platform: "youtube",
+        title: "The AI Foundry Hyderabad | Tredence x AIM | Aftermovie",
+        category: "AD Films",
+        source: "AIM Events",
+        year: "May 2026",
+        views: 3800,
+        viewsLabel: "2026 Aftermovie",
+        desc: "Dynamic commercial event film capturing developers and architects at Tredence's AI Foundry Edition III."
+      },
+      {
+        id: "1TzsmY7D2dM",
+        platform: "youtube",
+        title: "Inside AIM Media House — Video Storytelling Hub Showreel",
+        category: "Corporate Ads",
+        source: "AIM Network",
+        year: "2026",
+        views: 15000,
+        viewsLabel: "Featured Brand Film",
+        desc: "Flagship brand & studio showpiece highlighting AIM Media House's multi-format video production ecosystem."
+      }
+    ];
+
+    const CATEGORIES = ["All", "Feature Films", "Documentary", "Corporate Ads", "TVCs", "AD Films"];
+    const STORAGE_KEY = "shrihari_portfolio_custom_v1";
+
+    let customProjects = [];
+    try {
+      customProjects = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+    } catch (e) { customProjects = []; }
+
+    let activeCategory = "All";
+    let currentFiltered = [];
+    let activeModalIndex = 0;
+
+    function getAllProjects() {
+      return [...customProjects, ...DEFAULT_PROJECTS];
+    }
+
+    function renderTabs() {
+      const all = getAllProjects();
+      const wrap = document.getElementById("categoryTabs");
+      wrap.innerHTML = CATEGORIES.map(cat => {
+        const count = cat === "All" ? all.length : all.filter(p => p.category === cat).length;
+        return `<button class="tab ${activeCategory === cat ? 'active' : ''}" onclick="setCategory('${cat}')">${cat}<span class="tab-count">(${count})</span></button>`;
+      }).join("");
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      renderTabs();
+      renderGrid();
+    }
+
+    function getThumbUrl(item) {
+      if (item.thumb) return item.thumb;
+      if (item.platform === "youtube") {
+        return `https://i.ytimg.com/vi/${item.id}/hqdefault.jpg`;
+      }
+      return "data:image/svg+xml;utf8," + encodeURIComponent(
+        `<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'>
+          <rect width='640' height='360' fill='#11141c'/>
+          <text x='50%' y='48%' fill='#d4a853' font-family='sans-serif' font-size='22' font-weight='bold' text-anchor='middle'>${item.platform.toUpperCase()} REEL</text>
+          <text x='50%' y='60%' fill='#9ca3af' font-family='sans-serif' font-size='14' text-anchor='middle'>Click to Play In-Site</text>
+        </svg>`
+      );
+    }
+
+    function renderGrid() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const src = document.getElementById("sourceFilter").value;
+      const sortBy = document.getElementById("sortSelect").value;
+
+      let list = getAllProjects().filter(p => {
+        const matchCat = activeCategory === "All" || p.category === activeCategory;
+        const matchSrc = src === "ALL" || p.source === src;
+        const matchQ = !q || p.title.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+        return matchCat && matchSrc && matchQ;
+      });
+
+      if (sortBy === "trending") {
+        list.sort((a, b) => (b.views || 0) - (a.views || 0));
+      }
+
+      currentFiltered = list;
+      const grid = document.getElementById("videoGrid");
+
+      let html = list.map((item, idx) => `
+        <article class="card" onclick="openVideoModal(${idx})">
+          <div class="thumb-wrap">
+            <img src="${getThumbUrl(item)}" alt="${item.title.replace(/"/g, '&quot;')}" loading="lazy" />
+            <div class="thumb-overlay">
+              <div class="play-btn" aria-label="Play video">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+            <span class="badge-top-left mono">${item.category}</span>
+            <span class="badge-top-right mono">${item.viewsLabel || item.year}</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">${item.title}</h3>
+            <p class="card-desc">${item.desc}</p>
+            <div class="card-foot mono">
+              <span>${item.source}</span>
+              <span>${item.year} • PLAY ▶</span>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      // Always show helpful Behance Sync banner for Feature Films / TVCs or when empty
+      if (list.length === 0 || activeCategory === "Feature Films" || activeCategory === "TVCs") {
+        html += `
+          <div class="behance-banner">
+            <div style="max-width:650px;">
+              <div class="mono" style="font-size:0.75rem;color:var(--gold);margin-bottom:6px;">BEHANCE REEL SYNC // BEHANCE.NET/SHRIHARI248</div>
+              <h3 class="display" style="font-size:1.3rem;margin-bottom:6px;">Add Your ${activeCategory === 'All' ? 'Behance' : activeCategory} Directly for In-Site Playback</h3>
+              <p style="font-size:0.88rem;color:var(--muted);">
+                Behance blocks automated crawling of profile pages, so your <strong>Feature Films &amp; TVCs</strong> from <strong>behance.net/shrihari248</strong> can be linked in one click using the button here (supports Behance Project URLs, YouTube, Vimeo, or MP4).
+              </p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button class="btn btn-primary" onclick="openManager('${activeCategory === 'All' ? 'Feature Films' : activeCategory}')">+ Add ${activeCategory === 'All' ? 'Behance Work' : activeCategory}</button>
+              <a href="https://www.behance.net/shrihari248" target="_blank" rel="noopener" class="btn btn-outline">Open Behance Profile ↗</a>
+            </div>
+          </div>
+        `;
+      }
+
+      grid.innerHTML = html;
+    }
+
+    function getEmbedHtml(item) {
+      if (item.platform === "youtube") {
+        return `<iframe src="https://www.youtube-nocookie.com/embed/${item.id}?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      }
+      if (item.platform === "vimeo") {
+        return `<iframe src="https://player.vimeo.com/video/${item.id}?autoplay=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+      }
+      if (item.platform === "behance") {
+        return `<iframe src="https://www.behance.net/embed/project/${item.id}?ilo0=1" allowfullscreen lazyload frameborder="0" allow="clipboard-write"></iframe>`;
+      }
+      if (item.platform === "mp4") {
+        return `<video src="${item.id}" controls autoplay playsinline></video>`;
+      }
+      return "";
+    }
+
+    function getExternalUrl(item) {
+      if (item.platform === "youtube") return `https://www.youtube.com/watch?v=${item.id}`;
+      if (item.platform === "vimeo") return `https://vimeo.com/${item.id}`;
+      if (item.platform === "behance") return `https://www.behance.net/gallery/${item.id}/project`;
+      return item.id;
+    }
+
+    function openVideoModal(index) {
+      if (!currentFiltered.length) return;
+      activeModalIndex = index;
+      const item = currentFiltered[index];
+      document.getElementById("modalCat").textContent = item.category;
+      document.getElementById("modalSource").textContent = item.source;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalDesc").textContent = item.desc;
+      document.getElementById("modalStats").textContent = `${item.viewsLabel || ''} • ${item.year}`;
+      document.getElementById("modalExternal").href = getExternalUrl(item);
+      document.getElementById("playerWrap").innerHTML = getEmbedHtml(item);
+      document.getElementById("videoModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeVideoModal() {
+      document.getElementById("videoModal").classList.remove("open");
+      document.getElementById("playerWrap").innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    function stepVideo(dir) {
+      if (!currentFiltered.length) return;
+      const next = (activeModalIndex + dir + currentFiltered.length) % currentFiltered.length;
+      openVideoModal(next);
+    }
+
+    function playFeatured() {
+      setCategory("All");
+      openVideoModal(0);
+    }
+
+    // Studio Manager to add Behance / Custom Videos
+    function openManager(defaultCat) {
+      if (defaultCat && CATEGORIES.includes(defaultCat)) {
+        document.getElementById("fCategory").value = defaultCat;
+      }
+      document.getElementById("managerModal").classList.add("open");
+    }
+
+    function closeManager() {
+      document.getElementById("managerModal").classList.remove("open");
+    }
+
+    function extractId(platform, raw) {
+      const val = raw.trim();
+      if (platform === "youtube") {
+        const m = val.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+        return m ? m[1] : val;
+      }
+      if (platform === "vimeo") {
+        const m = val.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+        return m ? m[1] : val;
+      }
+      if (platform === "behance") {
+        const m = val.match(/(?:gallery|project)\/(\d+)/);
+        return m ? m[1] : val;
+      }
+      return val;
+    }
+
+    function handleAddProject(e) {
+      e.preventDefault();
+      const platform = document.getElementById("fPlatform").value;
+      const rawUrl = document.getElementById("fUrl").value;
+      const id = extractId(platform, rawUrl);
+      const newItem = {
+        id,
+        platform,
+        title: document.getElementById("fTitle").value.trim(),
+        category: document.getElementById("fCategory").value,
+        source: platform === "behance" ? "Behance" : "Custom Reel",
+        year: "2026",
+        views: 999999,
+        viewsLabel: platform === "behance" ? "Behance Reel" : "Featured",
+        desc: document.getElementById("fDesc").value.trim() || "Cinematography by Shrihari."
+      };
+      customProjects.unshift(newItem);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(customProjects));
+      closeManager();
+      document.getElementById("addForm").reset();
+      setCategory(newItem.category);
+      openVideoModal(0);
+    }
+
+    function exportProjectsJson() {
+      const data = JSON.stringify(getAllProjects(), null, 2);
+      navigator.clipboard.writeText(data).then(() => {
+        alert("Copied! Replace DEFAULT_PROJECTS in index.html with this JSON to make your added Behance/custom videos permanent for all visitors.");
+      });
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderGrid);
+    document.getElementById("sourceFilter").addEventListener("change", renderGrid);
+    document.getElementById("sortSelect").addEventListener("change", renderGrid);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") { closeVideoModal(); closeManager(); }
+    });
+
+    renderTabs();
+    renderGrid();
+  </script>
+</body>
+</html>
